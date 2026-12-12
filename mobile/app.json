@@ -25,10 +25,14 @@
       "predictiveBackGestureEnabled": false
     },
     "extra": {
-      "apiUrl": ""
+      "apiUrl": "https://kovil-3d-tracker.onrender.com",
+      "eas": {
+        "projectId": "6b638a49-0a20-43b5-a63d-afbeb9d62c1b"
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "owner": "manoharielangodura"
   }
 }

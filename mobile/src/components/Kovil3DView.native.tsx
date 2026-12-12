@@ -58,7 +58,7 @@ export const Kovil3DView: React.FC<Kovil3DViewProps> = ({
 
     async function loadThree() {
       const urls = [
-        [${JSON.stringify(localThreeUrl)}, 2000],
+        [${JSON.stringify(localThreeUrl)}, 5000],
         [${JSON.stringify(cdnThreeUrl)}, 8000],
         [${JSON.stringify(unpkgThreeUrl)}, 8000]
       ];

@@ -14,7 +14,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://kovil-tracker-backend.onrender.com"
+        "EXPO_PUBLIC_API_URL": "https://kovil-3d-tracker.onrender.com"
       }
     },
     "production": {
@@ -22,7 +22,7 @@
         "buildType": "app-bundle"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://kovil-tracker-backend.onrender.com"
+        "EXPO_PUBLIC_API_URL": "https://kovil-3d-tracker.onrender.com"
       }
     }
   },
