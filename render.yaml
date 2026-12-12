@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: kovil-tracker-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: DEFAULT_MAX_CAPACITY
+        value: "500"
+      - key: DEFAULT_ALLOWED_MINUTES
+        value: "30"
+      - key: DEFAULT_ALERT_BEFORE_MINUTES
+        value: "10"
+      - key: DEFAULT_PENALTY_SLAB_MINUTES
+        value: "5"
+      - key: DEFAULT_PENALTY_PER_SLAB
+        value: "20"
