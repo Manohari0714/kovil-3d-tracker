@@ -37,6 +37,70 @@ const io = new Server(server, {
   },
 });
 
+const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - 3D Kovil Tracker</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 32px auto; padding: 0 20px; line-height: 1.65; color: #1f2937; background: #fffbf4; }
+    h1, h2 { color: #7c2d12; }
+    .card { background: #ffffff; border: 1px solid #fed7aa; border-radius: 12px; padding: 24px; }
+    .meta { color: #6b7280; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy — 3D Kovil Tracker</h1>
+    <p class="meta">Effective Date: December 14, 2026 • Package ID: <code>com.kovil.tracker</code></p>
+
+    <p><strong>3D Kovil Tracker</strong> respects your privacy. This Privacy Policy explains how information is collected, used, and protected when you use our mobile application.</p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li><strong>Devotee Registration Details:</strong> Full name, 10-digit mobile number, and member count entered during temple pre-entry registration or pass lookup.</li>
+      <li><strong>Entry &amp; Exit Timestamps:</strong> IN Gate check-in time, OUT Gate check-out time, duration inside the temple, and any applicable overtime penalty record.</li>
+    </ul>
+
+    <h2>2. How We Use Information</h2>
+    <ul>
+      <li>To manage temple crowd capacity (e.g., enforcing maximum occupancy limits).</li>
+      <li>To generate your digital entry Pass Code (<code>KVL-XXXXX</code>) and allow login/pass lookup via your 10-digit mobile number.</li>
+      <li>To track the 30-minute darshan timer and deliver real-time 10-minute pre-exit alerts and overtime fee calculations at the OUT Gate.</li>
+    </ul>
+
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li><strong>INTERNET:</strong> Used to connect securely over HTTPS to our backend API for real-time temple capacity, registration, and timer alerts.</li>
+      <li><strong>VIBRATE:</strong> Used to alert devotees when their 10-minute pre-exit warning or overtime notification triggers.</li>
+    </ul>
+
+    <h2>4. Data Storage, Security &amp; Sharing</h2>
+    <p>Data is transmitted over encrypted HTTPS connections and stored in MongoDB Atlas solely for operating temple entry/exit tracking. We do <strong>not</strong> sell, rent, or share your personal information with third-party advertisers or data brokers.</p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>Temple pass records are retained only for operational crowd tracking and audit history. You may request deletion of your registration record by contacting the developer.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>This app is intended for general temple management and adult devotees/gate staff and does not knowingly collect data directly from children under 13.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have questions or data deletion requests, contact:<br />
+    <strong>Developer:</strong> Manohari<br />
+    <strong>Email:</strong> manoharielangodurai@gmail.com</p>
+  </div>
+</body>
+</html>`;
+
+app.get('/', (_req, res) => {
+  res.json({ ok: true, app: '3D Kovil Tracker API', privacyPolicy: '/privacy-policy', health: '/api/health' });
+});
+
+app.get('/privacy-policy', (_req, res) => {
+  res.type('html').send(PRIVACY_POLICY_HTML);
+});
+
 app.use('/api', createTempleRouter(io));
 
 // Global error handler
