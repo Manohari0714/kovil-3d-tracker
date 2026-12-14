@@ -42,7 +42,7 @@ const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - 3D Kovil Tracker</title>
+  <title>Privacy Policy - DarshanFlow</title>
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 32px auto; padding: 0 20px; line-height: 1.65; color: #1f2937; background: #fffbf4; }
     h1, h2 { color: #7c2d12; }
@@ -52,10 +52,10 @@ const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
 </head>
 <body>
   <div class="card">
-    <h1>Privacy Policy — 3D Kovil Tracker</h1>
+    <h1>Privacy Policy — DarshanFlow</h1>
     <p class="meta">Effective Date: December 14, 2026 • Package ID: <code>com.kovil.tracker</code></p>
 
-    <p><strong>3D Kovil Tracker</strong> respects your privacy. This Privacy Policy explains how information is collected, used, and protected when you use our mobile application.</p>
+    <p><strong>DarshanFlow</strong> respects your privacy. This Privacy Policy explains how information is collected, used, and protected when you use our mobile application.</p>
 
     <h2>1. Information We Collect</h2>
     <ul>
@@ -94,7 +94,7 @@ const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
 </html>`;
 
 app.get('/', (_req, res) => {
-  res.json({ ok: true, app: '3D Kovil Tracker API', privacyPolicy: '/privacy-policy', health: '/api/health' });
+  res.json({ ok: true, app: 'DarshanFlow API', privacyPolicy: '/privacy-policy', health: '/api/health' });
 });
 
 app.get('/privacy-policy', (_req, res) => {
