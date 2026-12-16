@@ -16,7 +16,7 @@
     },
     "android": {
       "package": "com.kovil.tracker",
-      "versionCode": 2,
+      "versionCode": 3,
       "permissions": [
         "INTERNET",
         "VIBRATE"
