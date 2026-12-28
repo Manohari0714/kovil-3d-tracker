@@ -80,7 +80,7 @@ const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
     <p>Data is transmitted over encrypted HTTPS connections and stored in MongoDB Atlas solely for operating temple entry/exit tracking. We do <strong>not</strong> sell, rent, or share your personal information with third-party advertisers or data brokers.</p>
 
     <h2>5. Data Retention &amp; Deletion</h2>
-    <p>Temple pass records are retained only for operational crowd tracking and audit history. You may request deletion of your registration record by contacting the developer.</p>
+    <p>Temple pass records are retained only for operational crowd tracking and audit history (up to 90 days unless earlier deletion is requested). For full deletion steps, visit our <a href="/delete-data">Data Deletion Page</a>.</p>
 
     <h2>6. Children's Privacy</h2>
     <p>This app is intended for general temple management and adult devotees/gate staff and does not knowingly collect data directly from children under 13.</p>
@@ -93,12 +93,70 @@ const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
 </body>
 </html>`;
 
+const DELETE_DATA_HTML = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Your Data - DarshanFlow</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 32px auto; padding: 0 20px; line-height: 1.65; color: #1f2937; background: #fffbf4; }
+    h1, h2 { color: #7c2d12; }
+    .card { background: #ffffff; border: 1px solid #fed7aa; border-radius: 12px; padding: 24px; }
+    .meta { color: #6b7280; font-size: 14px; }
+    .box { background: #fff7ed; border: 1px solid #fdba74; border-radius: 8px; padding: 14px 18px; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Data Deletion Request — DarshanFlow</h1>
+    <p class="meta">App Name: <strong>DarshanFlow</strong> • Developer: <strong>Manohari</strong> • Package ID: <code>com.kovil.tracker</code></p>
+
+    <p>You can request deletion of your personal data stored by <strong>DarshanFlow</strong> at any time by following the steps below.</p>
+
+    <div class="box">
+      <h2>Steps to Request Data Deletion</h2>
+      <ol>
+        <li>Send an email to <strong>manoharielangodurai@gmail.com</strong> with the subject line: <code>DarshanFlow Data Deletion Request</code>.</li>
+        <li>Include your registered <strong>10-digit mobile number</strong> and/or <strong>Pass Code</strong> (e.g. <code>KVL-XXXXX</code>) so we can locate your record.</li>
+        <li>We will verify your request and permanently delete your personal data within <strong>7 business days</strong>, then send a confirmation email.</li>
+      </ol>
+    </div>
+
+    <h2>Data Types Deleted</h2>
+    <ul>
+      <li>Devotee full name</li>
+      <li>10-digit mobile number</li>
+      <li>Pass registration record and alert notification logs tied to your mobile number</li>
+    </ul>
+
+    <h2>Data Types Kept &amp; Retention Period</h2>
+    <ul>
+      <li>Anonymized, non-personal aggregate crowd counts (e.g. total visitors count) may be retained for temple capacity statistics without any name or phone number.</li>
+      <li>Active un-deleted pass logs are retained for up to <strong>90 days</strong> for operational temple audit purposes, or removed immediately upon your deletion request.</li>
+    </ul>
+
+    <p>Return to <a href="/privacy-policy">DarshanFlow Privacy Policy</a>.</p>
+  </div>
+</body>
+</html>`;
+
 app.get('/', (_req, res) => {
-  res.json({ ok: true, app: 'DarshanFlow API', privacyPolicy: '/privacy-policy', health: '/api/health' });
+  res.json({
+    ok: true,
+    app: 'DarshanFlow API',
+    privacyPolicy: '/privacy-policy',
+    deleteData: '/delete-data',
+    health: '/api/health',
+  });
 });
 
 app.get('/privacy-policy', (_req, res) => {
   res.type('html').send(PRIVACY_POLICY_HTML);
+});
+
+app.get('/delete-data', (_req, res) => {
+  res.type('html').send(DELETE_DATA_HTML);
 });
 
 app.use('/api', createTempleRouter(io));
