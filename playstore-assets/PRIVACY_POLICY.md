@@ -1,7 +1,7 @@
 # Privacy Policy — DarshanFlow
 
 • **App Name:** DarshanFlow
-• **Package ID:** `com.kovil.tracker`
+• **Package ID:** `com.Dharshanflow.tracker`
 • **Effective Date:** December 14, 2026
 • **Live URL:** `https://kovil-3d-tracker.onrender.com/privacy-policy`
 

@@ -2,7 +2,7 @@
 
 ## App Name & Concept
 • **App Name:** `DarshanFlow` — smooth movement of devotees
-• **Package Name:** `com.kovil.tracker`
+• **Package Name:** `com.Dharshanflow.tracker`
 • **Category:** `Tools` (Free)
 • **Contact Email:** `manoharielangodurai@gmail.com`
 • **Privacy Policy URL:** `https://kovil-3d-tracker.onrender.com/privacy-policy`
@@ -18,16 +18,21 @@
 
 ## Full Description *(Clean Bullet Format)*
 ```text
-DarshanFlow — smooth movement of devotees with real-time 3D temple crowd and darshan timer tracking.
+DarshanFlow — smooth movement of devotees with real-time 3D Kovil crowd and timer management.
 
-• Live 3D Kovil View: watch devotees move smoothly through IN and OUT gates around the Sanctum
-• Capacity Control: enforce a 500-member limit inside the temple at the IN Gate
-• Pass Registration & Login: register with name, 10-digit mobile number, and member count to get a Pass Code
-• 30-Minute Darshan Timer: live countdown for every devotee from IN Gate entry to OUT Gate exit
-• 10-Minute Pre-Exit Alert: personalized alert message sent 10 minutes before the 30-minute limit ends
-• Overtime Penalty Tracker: automatic slab-based penalty calculation at the OUT Gate for extra time
-• Real-Time Sync: instant updates across devices powered by cloud database and live alerts
+• DarshanFlow: smooth movement of devotees inside the 3D Kovil through IN and OUT gates
+• SevaQ: register with name and 10-digit mobile number (or log in) to get your Pass Code before entry
+• TempleSync: crowd and timing in sync — 500-member capacity limit, 30-minute darshan timer, and automatic overtime penalty at OUT Gate
+• Shanti Queue: peaceful waiting with real-time 10-minute pre-exit alert messages for every devotee
 ```
+
+---
+
+## App Usage Instructions *(Step-by-Step)*
+• **DarshanFlow:** open the **3D Kovil** tab to watch logged-in devotees move smoothly around the Sanctum and check live occupancy (`0/500`)
+• **SevaQ:** open the **Register** tab to register (10-digit mobile number + member count) or log in with your mobile number to view your Pass Code
+• **TempleSync:** open the **IN / OUT** tab to admit devotees through the IN Gate (enforcing the 500 limit and starting the 30-minute timer) and check them out at the OUT Gate (calculating overtime penalty if over 30 mins)
+• **Shanti Queue:** open the **Monitor** tab to track peaceful waiting times, live 10-minute pre-exit alerts for each devotee, and temple capacity rules
 
 ---
 

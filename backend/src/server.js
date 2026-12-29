@@ -53,7 +53,7 @@ const PRIVACY_POLICY_HTML = `<!DOCTYPE html>
 <body>
   <div class="card">
     <h1>Privacy Policy — DarshanFlow</h1>
-    <p class="meta">Effective Date: December 14, 2026 • Package ID: <code>com.kovil.tracker</code></p>
+    <p class="meta">Effective Date: December 14, 2026 • Package ID: <code>com.Dharshanflow.tracker</code></p>
 
     <p><strong>DarshanFlow</strong> respects your privacy. This Privacy Policy explains how information is collected, used, and protected when you use our mobile application.</p>
 
@@ -110,7 +110,7 @@ const DELETE_DATA_HTML = `<!DOCTYPE html>
 <body>
   <div class="card">
     <h1>Data Deletion Request — DarshanFlow</h1>
-    <p class="meta">App Name: <strong>DarshanFlow</strong> • Developer: <strong>Manohari</strong> • Package ID: <code>com.kovil.tracker</code></p>
+    <p class="meta">App Name: <strong>DarshanFlow</strong> • Developer: <strong>Manohari</strong> • Package ID: <code>com.Dharshanflow.tracker</code></p>
 
     <p>You can request deletion of your personal data stored by <strong>DarshanFlow</strong> at any time by following the steps below.</p>
 
