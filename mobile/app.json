@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "DarshanFlow",
-    "slug": "kovil-3d-tracker",
+    "slug": "product",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -32,12 +32,12 @@
     "extra": {
       "apiUrl": "https://kovil-3d-tracker.onrender.com",
       "eas": {
-        "projectId": "6b638a49-0a20-43b5-a63d-afbeb9d62c1b"
+        "projectId": "90b2d168-492e-42a2-b0f1-5c6b468c63fc"
       }
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "owner": "manoharielangodura"
+    "owner": "mano1407"
   }
 }
